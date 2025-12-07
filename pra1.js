@@ -26,3 +26,12 @@ z["friends"] = ["Ram", "Shyam"]; //adding a new property friends
 z.country = "Nepal"; //adding a new property country
 console.log(z);
 // z = {               //reassigning the object will give error
+/*create dictionary*/
+const dict = {
+  appreciate: "recognize the full worth of.",
+  benevolent: "well meaning and kindly.",
+  candid: "truthful and straightforward; frank.",
+};
+console.log(dict);
+console.log(dict.candid); // to access the value of a key in the dictionary
+console.log(dict["benevolent"]); //accessing using bracket notation
